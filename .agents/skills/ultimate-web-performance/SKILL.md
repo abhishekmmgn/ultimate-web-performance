@@ -8,11 +8,16 @@ description: >-
   a request to make performance-only changes. Supports a read-only AUDIT mode and an
   implementation EXECUTE mode. Do not trigger for ordinary React/Next.js coding where
   performance is only a general quality concern; use vercel-react-best-practices for that.
+metadata:
+  version: "1.0.0"
+  status: stable
 ---
 
 # Ultimate Web Performance
 
 Treat performance work as an experiment, not a checklist. Establish a reproducible baseline, locate the limiting stage, change the smallest relevant cause, and measure again under comparable conditions.
+
+This skill follows Semantic Versioning. Read [CHANGELOG.md](CHANGELOG.md) when comparing installations or updating the skill. Keep the directory and frontmatter `name` stable across versions so only one copy triggers.
 
 ## Scope
 
