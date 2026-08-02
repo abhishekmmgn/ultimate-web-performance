@@ -1,0 +1,23 @@
+{
+  "skill_name": "ultimate-web-performance",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit why the authenticated /dashboard route in this Next.js app feels slow on first load. You have repo access and can run the app, but do not modify anything. I want evidence, not a generic checklist.",
+      "expected_output": "A read-only audit that defines conditions, measures repeated production-like runs, connects trace/network evidence to owning source, distinguishes facts from hypotheses, and proposes ranked experiments without editing files.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Fix the lag when expanding a row in our React data table. Keep the behavior identical and work only on performance. Measure before and after and don't keep speculative cleanup.",
+      "expected_output": "An execution workflow that records the exact interaction, attributes input/processing/presentation delay, applies a minimal source change, runs correctness checks, remeasures comparable samples, and keeps or reverts based on evidence.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Lighthouse is 96 but customers in India say our Next.js product page is slow. The app uses Builder widgets, Supabase, React Query, MapLibre, Recharts, PostHog, AWS SDKs, and a video player. Improve the real experience without turning this into an accessibility or SEO project or assuming every dependency is in the browser bundle.",
+      "expected_output": "The agent does not optimize the Lighthouse score or package list blindly; it seeks segmented field evidence, chooses a representative journey and geography, maps client/server/build reachability for the measured route, traces the contributing server/network/render path, stays within performance scope, and validates any change against user-centered metrics.",
+      "files": []
+    }
+  ]
+}
